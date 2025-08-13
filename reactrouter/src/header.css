@@ -1,0 +1,36 @@
+.header{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: larger;
+    text-decoration: none;
+}
+body {
+    margin: 0px;
+    padding: 0px;
+}
+ul {
+    display: flex;
+    list-style: none;
+}
+li {
+    margin: 4px;
+    padding: 4px;
+}
+.header .link{
+    text-decoration: none;
+    font-size: 20px;
+    color: blue;
+}
+.college .link {
+    text-decoration: none;
+    font-size: 20px;
+    margin: 4px;
+    padding: 4px;
+}
+.active {
+    font-weight: bold;
+    font-size: 30px;
+    color: darkred;
+}

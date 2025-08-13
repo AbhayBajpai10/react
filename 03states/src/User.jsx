@@ -1,0 +1,10 @@
+import React from 'react'
+
+export default function User(props) {
+  return (
+    <div>
+      <h1>Props uses</h1>
+      <h1>Name: {props.name} Subject={props.subject}</h1>
+    </div>
+  )
+}
